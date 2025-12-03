@@ -1,0 +1,52 @@
+[
+   {
+      "directory" : "C:/Users/goldf/Downloads/319k lab/MSPM0_ValvanoWare/ECE319K_Lab7/Debug",
+      "command"   : "clang++ -I\"C:/Users/goldf/Downloads/319k lab/MSPM0_ValvanoWare/ECE319K_Lab7\" -I\"C:/Users/goldf/Downloads/319k lab/MSPM0_ValvanoWare/ECE319K_Lab7/Debug\" -I\"C:/ti/mspm0_sdk_2_03_00_07/source/third_party/CMSIS/Core/Include\" -I\"C:/ti/mspm0_sdk_2_03_00_07/source\" -I\"C:/ti/ccs2000/ccs/tools/compiler/ti-cgt-armllvm_4.0.1.LTS/include\" -D__MSPM0G3507__ -isystem\"C:/ti/ccs2000/ccs/tools/compiler/ti-cgt-armllvm_4.0.1.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"C:/ti/ccs2000/ccs/tools/compiler/ti-cgt-armllvm_4.0.1.LTS/include/c++/v1\" -isystem\"C:/ti/ccs2000/ccs/tools/compiler/ti-cgt-armllvm_4.0.1.LTS/lib/clang/18/include\" -isystem\"C:/ti/ccs2000/ccs/tools/compiler/ti-cgt-armllvm_4.0.1.LTS/include/c\" -I\"C:/Users/goldf/Downloads/319k lab/MSPM0_ValvanoWare/ECE319K_Lab7/Debug/syscfg\"",
+      "file"      : "C:/Users/goldf/Downloads/319k lab/MSPM0_ValvanoWare/inc/ADC1.c"
+   },
+   {
+      "directory" : "C:/Users/goldf/Downloads/319k lab/MSPM0_ValvanoWare/ECE319K_Lab7/Debug",
+      "command"   : "clang++ -I\"C:/Users/goldf/Downloads/319k lab/MSPM0_ValvanoWare/ECE319K_Lab7\" -I\"C:/Users/goldf/Downloads/319k lab/MSPM0_ValvanoWare/ECE319K_Lab7/Debug\" -I\"C:/ti/mspm0_sdk_2_03_00_07/source/third_party/CMSIS/Core/Include\" -I\"C:/ti/mspm0_sdk_2_03_00_07/source\" -I\"C:/ti/ccs2000/ccs/tools/compiler/ti-cgt-armllvm_4.0.1.LTS/include\" -D__MSPM0G3507__ -isystem\"C:/ti/ccs2000/ccs/tools/compiler/ti-cgt-armllvm_4.0.1.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"C:/ti/ccs2000/ccs/tools/compiler/ti-cgt-armllvm_4.0.1.LTS/include/c++/v1\" -isystem\"C:/ti/ccs2000/ccs/tools/compiler/ti-cgt-armllvm_4.0.1.LTS/lib/clang/18/include\" -isystem\"C:/ti/ccs2000/ccs/tools/compiler/ti-cgt-armllvm_4.0.1.LTS/include/c\" -I\"C:/Users/goldf/Downloads/319k lab/MSPM0_ValvanoWare/ECE319K_Lab7/Debug/syscfg\"",
+      "file"      : "C:/Users/goldf/Downloads/319k lab/MSPM0_ValvanoWare/inc/Clock.c"
+   },
+   {
+      "directory" : "C:/Users/goldf/Downloads/319k lab/MSPM0_ValvanoWare/ECE319K_Lab7/Debug",
+      "command"   : "clang++ -I\"C:/Users/goldf/Downloads/319k lab/MSPM0_ValvanoWare/ECE319K_Lab7\" -I\"C:/Users/goldf/Downloads/319k lab/MSPM0_ValvanoWare/ECE319K_Lab7/Debug\" -I\"C:/ti/mspm0_sdk_2_03_00_07/source/third_party/CMSIS/Core/Include\" -I\"C:/ti/mspm0_sdk_2_03_00_07/source\" -I\"C:/ti/ccs2000/ccs/tools/compiler/ti-cgt-armllvm_4.0.1.LTS/include\" -D__MSPM0G3507__ -isystem\"C:/ti/ccs2000/ccs/tools/compiler/ti-cgt-armllvm_4.0.1.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"C:/ti/ccs2000/ccs/tools/compiler/ti-cgt-armllvm_4.0.1.LTS/include/c++/v1\" -isystem\"C:/ti/ccs2000/ccs/tools/compiler/ti-cgt-armllvm_4.0.1.LTS/lib/clang/18/include\" -isystem\"C:/ti/ccs2000/ccs/tools/compiler/ti-cgt-armllvm_4.0.1.LTS/include/c\" -I\"C:/Users/goldf/Downloads/319k lab/MSPM0_ValvanoWare/ECE319K_Lab7/Debug/syscfg\"",
+      "file"      : "C:/Users/goldf/Downloads/319k lab/MSPM0_ValvanoWare/ECE319K_Lab7/Lab7Main.c"
+   },
+   {
+      "directory" : "C:/Users/goldf/Downloads/319k lab/MSPM0_ValvanoWare/ECE319K_Lab7/Debug",
+      "command"   : "clang++ -I\"C:/Users/goldf/Downloads/319k lab/MSPM0_ValvanoWare/ECE319K_Lab7\" -I\"C:/Users/goldf/Downloads/319k lab/MSPM0_ValvanoWare/ECE319K_Lab7/Debug\" -I\"C:/ti/mspm0_sdk_2_03_00_07/source/third_party/CMSIS/Core/Include\" -I\"C:/ti/mspm0_sdk_2_03_00_07/source\" -I\"C:/ti/ccs2000/ccs/tools/compiler/ti-cgt-armllvm_4.0.1.LTS/include\" -D__MSPM0G3507__ -isystem\"C:/ti/ccs2000/ccs/tools/compiler/ti-cgt-armllvm_4.0.1.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"C:/ti/ccs2000/ccs/tools/compiler/ti-cgt-armllvm_4.0.1.LTS/include/c++/v1\" -isystem\"C:/ti/ccs2000/ccs/tools/compiler/ti-cgt-armllvm_4.0.1.LTS/lib/clang/18/include\" -isystem\"C:/ti/ccs2000/ccs/tools/compiler/ti-cgt-armllvm_4.0.1.LTS/include/c\" -I\"C:/Users/goldf/Downloads/319k lab/MSPM0_ValvanoWare/ECE319K_Lab7/Debug/syscfg\"",
+      "file"      : "C:/Users/goldf/Downloads/319k lab/MSPM0_ValvanoWare/inc/LaunchPad.c"
+   },
+   {
+      "directory" : "C:/Users/goldf/Downloads/319k lab/MSPM0_ValvanoWare/ECE319K_Lab7/Debug",
+      "command"   : "clang++ -I\"C:/Users/goldf/Downloads/319k lab/MSPM0_ValvanoWare/ECE319K_Lab7\" -I\"C:/Users/goldf/Downloads/319k lab/MSPM0_ValvanoWare/ECE319K_Lab7/Debug\" -I\"C:/ti/mspm0_sdk_2_03_00_07/source/third_party/CMSIS/Core/Include\" -I\"C:/ti/mspm0_sdk_2_03_00_07/source\" -I\"C:/ti/ccs2000/ccs/tools/compiler/ti-cgt-armllvm_4.0.1.LTS/include\" -D__MSPM0G3507__ -isystem\"C:/ti/ccs2000/ccs/tools/compiler/ti-cgt-armllvm_4.0.1.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"C:/ti/ccs2000/ccs/tools/compiler/ti-cgt-armllvm_4.0.1.LTS/include/c++/v1\" -isystem\"C:/ti/ccs2000/ccs/tools/compiler/ti-cgt-armllvm_4.0.1.LTS/lib/clang/18/include\" -isystem\"C:/ti/ccs2000/ccs/tools/compiler/ti-cgt-armllvm_4.0.1.LTS/include/c\" -I\"C:/Users/goldf/Downloads/319k lab/MSPM0_ValvanoWare/ECE319K_Lab7/Debug/syscfg\"",
+      "file"      : "C:/Users/goldf/Downloads/319k lab/MSPM0_ValvanoWare/inc/SPI.c"
+   },
+   {
+      "directory" : "C:/Users/goldf/Downloads/319k lab/MSPM0_ValvanoWare/ECE319K_Lab7/Debug",
+      "command"   : "clang++ -I\"C:/Users/goldf/Downloads/319k lab/MSPM0_ValvanoWare/ECE319K_Lab7\" -I\"C:/Users/goldf/Downloads/319k lab/MSPM0_ValvanoWare/ECE319K_Lab7/Debug\" -I\"C:/ti/mspm0_sdk_2_03_00_07/source/third_party/CMSIS/Core/Include\" -I\"C:/ti/mspm0_sdk_2_03_00_07/source\" -I\"C:/ti/ccs2000/ccs/tools/compiler/ti-cgt-armllvm_4.0.1.LTS/include\" -D__MSPM0G3507__ -isystem\"C:/ti/ccs2000/ccs/tools/compiler/ti-cgt-armllvm_4.0.1.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"C:/ti/ccs2000/ccs/tools/compiler/ti-cgt-armllvm_4.0.1.LTS/include/c++/v1\" -isystem\"C:/ti/ccs2000/ccs/tools/compiler/ti-cgt-armllvm_4.0.1.LTS/lib/clang/18/include\" -isystem\"C:/ti/ccs2000/ccs/tools/compiler/ti-cgt-armllvm_4.0.1.LTS/include/c\" -I\"C:/Users/goldf/Downloads/319k lab/MSPM0_ValvanoWare/ECE319K_Lab7/Debug/syscfg\"",
+      "file"      : "C:/Users/goldf/Downloads/319k lab/MSPM0_ValvanoWare/inc/ST7735.c"
+   },
+   {
+      "directory" : "C:/Users/goldf/Downloads/319k lab/MSPM0_ValvanoWare/ECE319K_Lab7/Debug",
+      "command"   : "clang++ -I\"C:/Users/goldf/Downloads/319k lab/MSPM0_ValvanoWare/ECE319K_Lab7\" -I\"C:/Users/goldf/Downloads/319k lab/MSPM0_ValvanoWare/ECE319K_Lab7/Debug\" -I\"C:/ti/mspm0_sdk_2_03_00_07/source/third_party/CMSIS/Core/Include\" -I\"C:/ti/mspm0_sdk_2_03_00_07/source\" -I\"C:/ti/ccs2000/ccs/tools/compiler/ti-cgt-armllvm_4.0.1.LTS/include\" -D__MSPM0G3507__ -isystem\"C:/ti/ccs2000/ccs/tools/compiler/ti-cgt-armllvm_4.0.1.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"C:/ti/ccs2000/ccs/tools/compiler/ti-cgt-armllvm_4.0.1.LTS/include/c++/v1\" -isystem\"C:/ti/ccs2000/ccs/tools/compiler/ti-cgt-armllvm_4.0.1.LTS/lib/clang/18/include\" -isystem\"C:/ti/ccs2000/ccs/tools/compiler/ti-cgt-armllvm_4.0.1.LTS/include/c\" -I\"C:/Users/goldf/Downloads/319k lab/MSPM0_ValvanoWare/ECE319K_Lab7/Debug/syscfg\"",
+      "file"      : "C:/Users/goldf/Downloads/319k lab/MSPM0_ValvanoWare/inc/TExaS.c"
+   },
+   {
+      "directory" : "C:/Users/goldf/Downloads/319k lab/MSPM0_ValvanoWare/ECE319K_Lab7/Debug",
+      "command"   : "clang++ -I\"C:/Users/goldf/Downloads/319k lab/MSPM0_ValvanoWare/ECE319K_Lab7\" -I\"C:/Users/goldf/Downloads/319k lab/MSPM0_ValvanoWare/ECE319K_Lab7/Debug\" -I\"C:/ti/mspm0_sdk_2_03_00_07/source/third_party/CMSIS/Core/Include\" -I\"C:/ti/mspm0_sdk_2_03_00_07/source\" -I\"C:/ti/ccs2000/ccs/tools/compiler/ti-cgt-armllvm_4.0.1.LTS/include\" -D__MSPM0G3507__ -isystem\"C:/ti/ccs2000/ccs/tools/compiler/ti-cgt-armllvm_4.0.1.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"C:/ti/ccs2000/ccs/tools/compiler/ti-cgt-armllvm_4.0.1.LTS/include/c++/v1\" -isystem\"C:/ti/ccs2000/ccs/tools/compiler/ti-cgt-armllvm_4.0.1.LTS/lib/clang/18/include\" -isystem\"C:/ti/ccs2000/ccs/tools/compiler/ti-cgt-armllvm_4.0.1.LTS/include/c\" -I\"C:/Users/goldf/Downloads/319k lab/MSPM0_ValvanoWare/ECE319K_Lab7/Debug/syscfg\"",
+      "file"      : "C:/Users/goldf/Downloads/319k lab/MSPM0_ValvanoWare/inc/Timer.c"
+   },
+   {
+      "directory" : "C:/Users/goldf/Downloads/319k lab/MSPM0_ValvanoWare/ECE319K_Lab7/Debug",
+      "command"   : "clang++ -I\"C:/Users/goldf/Downloads/319k lab/MSPM0_ValvanoWare/ECE319K_Lab7\" -I\"C:/Users/goldf/Downloads/319k lab/MSPM0_ValvanoWare/ECE319K_Lab7/Debug\" -I\"C:/ti/mspm0_sdk_2_03_00_07/source/third_party/CMSIS/Core/Include\" -I\"C:/ti/mspm0_sdk_2_03_00_07/source\" -I\"C:/ti/ccs2000/ccs/tools/compiler/ti-cgt-armllvm_4.0.1.LTS/include\" -D__MSPM0G3507__ -isystem\"C:/ti/ccs2000/ccs/tools/compiler/ti-cgt-armllvm_4.0.1.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"C:/ti/ccs2000/ccs/tools/compiler/ti-cgt-armllvm_4.0.1.LTS/include/c++/v1\" -isystem\"C:/ti/ccs2000/ccs/tools/compiler/ti-cgt-armllvm_4.0.1.LTS/lib/clang/18/include\" -isystem\"C:/ti/ccs2000/ccs/tools/compiler/ti-cgt-armllvm_4.0.1.LTS/include/c\" -I\"C:/Users/goldf/Downloads/319k lab/MSPM0_ValvanoWare/ECE319K_Lab7/Debug/syscfg\"",
+      "file"      : "C:/Users/goldf/Downloads/319k lab/MSPM0_ValvanoWare/ECE319K_Lab7/ticlang/startup_mspm0g3507_ticlang.c"
+   },
+   {
+      "directory" : "C:/Users/goldf/Downloads/319k lab/MSPM0_ValvanoWare/ECE319K_Lab7/Debug",
+      "command"   : "clang++ -I\"C:/Users/goldf/Downloads/319k lab/MSPM0_ValvanoWare/ECE319K_Lab7\" -I\"C:/Users/goldf/Downloads/319k lab/MSPM0_ValvanoWare/ECE319K_Lab7/Debug\" -I\"C:/ti/mspm0_sdk_2_03_00_07/source/third_party/CMSIS/Core/Include\" -I\"C:/ti/mspm0_sdk_2_03_00_07/source\" -I\"C:/ti/ccs2000/ccs/tools/compiler/ti-cgt-armllvm_4.0.1.LTS/include\" -D__MSPM0G3507__ -isystem\"C:/ti/ccs2000/ccs/tools/compiler/ti-cgt-armllvm_4.0.1.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"C:/ti/ccs2000/ccs/tools/compiler/ti-cgt-armllvm_4.0.1.LTS/include/c++/v1\" -isystem\"C:/ti/ccs2000/ccs/tools/compiler/ti-cgt-armllvm_4.0.1.LTS/lib/clang/18/include\" -isystem\"C:/ti/ccs2000/ccs/tools/compiler/ti-cgt-armllvm_4.0.1.LTS/include/c\" -I\"C:/Users/goldf/Downloads/319k lab/MSPM0_ValvanoWare/ECE319K_Lab7/Debug/syscfg\"",
+      "file"      : "C:/Users/goldf/Downloads/319k lab/MSPM0_ValvanoWare/ECE319K_Lab7/VcoMain.c"
+   }
+]
