@@ -7,7 +7,6 @@
 #include "../inc/TExaS.h"
 #include "../inc/Timer.h"
 #include "../inc/ADC1.h"
-#include "../inc/DAC5.h"
 
 //uses modified files from Dr. Valvano and Dr. Yerraballi
 //code for sampling at a frequency of 20KHz so that a beat machine can be made
@@ -22,12 +21,13 @@ uint8_t TExaS_LaunchPadLogicPB27PB26(void){
 }
 
 //global var
-uint32_t Data;        // 12-bit ADC
-uint32_t ADCFlag;     // define a semaphore
-uint32_t Time;
+volatile uint32_t Data;        // 12-bit ADC
+volatile uint8_t ADCFlag;     // define a semaphore
+volatile int xPos = 0;  //describes current position on oscilloscope monitor
 void VCOADCinit(void);
 uint32_t readADC(void);
 void VCOvout(uint32_t);
+void plotPointScreen(uint32_t);
 
 //init ADC for the VCO for ADC1 channel 5, PB18
 void VCOADCinit(void){
@@ -61,7 +61,6 @@ void TIMG0_IRQHandler(void){
     if((TIMG0->CPU_INT.IIDX) == 1){
         Data = readADC();
         ADCFlag = 1;
-        Time++;
     }
 }
 
@@ -78,6 +77,15 @@ void VCOvout(uint32_t vcodata){
     ST7735_OutChar(third + '0');
 }
 
+//plots one pixel at time, should look like line since it is going so fast
+void plotPointScreen(uint32_t currSample){
+  uint16_t yPos = 127 - ((currSample*127)/4095); 
+  ST7735_DrawFastVLine(xPos, 0, 128, ST7735_BLACK);
+  ST7735_DrawPixel(xPos, yPos, ST7735_BLUE);
+  xPos++;
+  if(xPos >= 160) xPos = 0;
+}
+
 int main(){
     __disable_irq();
     PLL_Init();
@@ -90,24 +98,14 @@ int main(){
     ST7735_PlotClear(0, 4095);      //set up screen
     TimerG0_IntArm(50, 40, 0);      //set up tim g0
     ADCFlag = 0;
-    Time = 0;
     __enable_irq();
 
 
     while(1){
         //wait for interrupt indefinitely
         if(ADCFlag){
-            ADCFlag = 0;
-            GPIOB->DOUTTGL31_0 = RED; //toggle for when interrupt happens
-            ST7735_SetCursor(0, 0);
-            VCOvout(Data);      //outputs actual voltage on top right
-        }
-        Time++;
-        if((Time%15) == 0){
-            ST7735_PlotPoint(Data);
-            //might do next line instead
-            //ST7735_PlotNext();
-            ST7735_PlotNextErase();         //check if you can erase so that the plotting isn't 2 Hz
+          ADCFlag = 0;
+          plotPointScreen(Data);
         }
     }
 }
